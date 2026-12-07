@@ -1,0 +1,87 @@
+.:
+total 20
+drwxr-xr-x    4 root     root          4096 Dec  5 11:13 .
+drwx------    5 root     root          4096 Dec  5 11:13 ..
+-rw-r--r--    1 root     root             0 Dec  5 11:07 Makefile
+-rw-r--r--    1 root     root             3 Dec  5 11:13 log
+drwxr-xr-x    2 root     root          4096 Dec  5 11:08 secrets
+drwxr-xr-x    3 root     root          4096 Dec  5 11:10 srcs
+
+./secrets:
+total 8
+drwxr-xr-x    2 root     root          4096 Dec  5 11:08 .
+drwxr-xr-x    4 root     root          4096 Dec  5 11:13 ..
+-rw-r--r--    1 root     root             0 Dec  5 11:08 credentials.txt
+-rw-r--r--    1 root     root             0 Dec  5 11:08 db_password.txt
+-rw-r--r--    1 root     root             0 Dec  5 11:08 db_root_password.txt
+
+./srcs:
+total 12
+drwxr-xr-x    3 root     root          4096 Dec  5 11:10 .
+drwxr-xr-x    4 root     root          4096 Dec  5 11:13 ..
+-rw-r--r--    1 root     root             0 Dec  5 11:10 .env
+-rw-r--r--    1 root     root             0 Dec  5 11:10 docker-compose.yml
+drwxr-xr-x    7 root     root          4096 Dec  5 11:10 requirements
+
+./srcs/requirements:
+total 28
+drwxr-xr-x    7 root     root          4096 Dec  5 11:10 .
+drwxr-xr-x    3 root     root          4096 Dec  5 11:10 ..
+drwxr-xr-x    2 root     root          4096 Dec  5 11:10 bonus
+drwxr-xr-x    4 root     root          4096 Dec  5 11:11 mariadb
+drwxr-xr-x    4 root     root          4096 Dec  5 11:12 nginx
+drwxr-xr-x    2 root     root          4096 Dec  5 11:10 tools
+drwxr-xr-x    2 root     root          4096 Dec  5 11:10 wordpress
+
+./srcs/requirements/bonus:
+total 8
+drwxr-xr-x    2 root     root          4096 Dec  5 11:10 .
+drwxr-xr-x    7 root     root          4096 Dec  5 11:10 ..
+
+./srcs/requirements/mariadb:
+total 16
+drwxr-xr-x    4 root     root          4096 Dec  5 11:11 .
+drwxr-xr-x    7 root     root          4096 Dec  5 11:10 ..
+-rw-r--r--    1 root     root             0 Dec  5 11:11 .dockerignore
+-rw-r--r--    1 root     root             0 Dec  5 11:11 Dockerfile
+drwxr-xr-x    2 root     root          4096 Dec  5 11:11 conf
+drwxr-xr-x    2 root     root          4096 Dec  5 11:11 tools
+
+./srcs/requirements/mariadb/conf:
+total 8
+drwxr-xr-x    2 root     root          4096 Dec  5 11:11 .
+drwxr-xr-x    4 root     root          4096 Dec  5 11:11 ..
+
+./srcs/requirements/mariadb/tools:
+total 8
+drwxr-xr-x    2 root     root          4096 Dec  5 11:11 .
+drwxr-xr-x    4 root     root          4096 Dec  5 11:11 ..
+
+./srcs/requirements/nginx:
+total 16
+drwxr-xr-x    4 root     root          4096 Dec  5 11:12 .
+drwxr-xr-x    7 root     root          4096 Dec  5 11:10 ..
+-rw-r--r--    1 root     root             0 Dec  5 11:12 .dockerignore
+-rw-r--r--    1 root     root             0 Dec  5 11:12 Dockerfile
+drwxr-xr-x    2 root     root          4096 Dec  5 11:12 conf
+drwxr-xr-x    2 root     root          4096 Dec  5 11:12 tools
+
+./srcs/requirements/nginx/conf:
+total 8
+drwxr-xr-x    2 root     root          4096 Dec  5 11:12 .
+drwxr-xr-x    4 root     root          4096 Dec  5 11:12 ..
+
+./srcs/requirements/nginx/tools:
+total 8
+drwxr-xr-x    2 root     root          4096 Dec  5 11:12 .
+drwxr-xr-x    4 root     root          4096 Dec  5 11:12 ..
+
+./srcs/requirements/tools:
+total 8
+drwxr-xr-x    2 root     root          4096 Dec  5 11:10 .
+drwxr-xr-x    7 root     root          4096 Dec  5 11:10 ..
+
+./srcs/requirements/wordpress:
+total 8
+drwxr-xr-x    2 root     root          4096 Dec  5 11:10 .
+drwxr-xr-x    7 root     root          4096 Dec  5 11:10 ..
