@@ -1,0 +1,21 @@
+name: Inception
+
+services:
+  nginx:
+    build:
+      dockerfile: Dockerfile
+      context: ./requirements/nginx
+    ports:
+      - "80:80"
+
+  mariadb:
+    build:
+      dockerfile: Dockerfile
+      context: ./requirements/mariadb
+
+  wordpress:
+    build:
+      dockerfile: Dockerfile
+      context: ./requirements/wordpress
+
+# to use if need to use depends on:

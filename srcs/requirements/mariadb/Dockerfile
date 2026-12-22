@@ -1,6 +1,6 @@
 FROM alpine:3.24.4
 
-RUN apk add --no-cache mariadb
+RUN apk add --no-cache mariadb mariadb-client
 
 RUN mkdir -p /run/mysqld
 RUN chown mysql:mysql /run/mysqld
