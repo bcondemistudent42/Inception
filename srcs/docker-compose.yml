@@ -1,4 +1,4 @@
-name: Inception
+name: inception
 
 services:
   nginx:
@@ -9,6 +9,8 @@ services:
       - "443:443"
     volumes:
      - wordpress_data:/var/www/html
+    networks:
+      - inception
 
   mariadb:
     build:
@@ -16,6 +18,8 @@ services:
       context: ./requirements/mariadb
     volumes:
       - mariadb_data:/var/lib/mysql
+    networks:
+      - inception
 
   wordpress:
     build:
@@ -23,6 +27,8 @@ services:
       context: ./requirements/wordpress
     volumes:
      - wordpress_data:/usr/share/webapps/wordpress
+    networks:
+      - inception
 
 volumes:
   mariadb_data:
@@ -37,3 +43,7 @@ volumes:
       type: none
       o: bind
       device: /home/bcondemi/data/wordpress
+
+networks:
+  inception:
+    driver: bridge
