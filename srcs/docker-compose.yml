@@ -6,16 +6,34 @@ services:
       dockerfile: Dockerfile
       context: ./requirements/nginx
     ports:
-      - "80:80"
+      - "443:443"
+    volumes:
+     - wordpress_data:/var/www/html
 
   mariadb:
     build:
       dockerfile: Dockerfile
       context: ./requirements/mariadb
+    volumes:
+      - mariadb_data:/var/lib/mysql
 
   wordpress:
     build:
       dockerfile: Dockerfile
       context: ./requirements/wordpress
+    volumes:
+     - wordpress_data:/usr/share/webapps/wordpress
 
-# to use if need to use depends on:
+volumes:
+  mariadb_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: /home/bcondemi/data/mariadb
+  wordpress_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: /home/bcondemi/data/wordpress

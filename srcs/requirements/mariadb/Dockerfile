@@ -1,9 +1,11 @@
 FROM alpine:3.24.4
 
-RUN apk add --no-cache mariadb mariadb-client
+RUN apk add --no-cache mariadb mariadb-client && \
+    mkdir -p /run/mysqld && \
+    chown -R mysql:mysql /run/mysqld && \
+    mkdir -p /script
 
-RUN mkdir -p /run/mysqld
-RUN chown mysql:mysql /run/mysqld
-RUN mariadb-install-db --user=mysql --datadir=/var/lib/mysql
+COPY tools/entrypoint.sh /script/entrypoint.sh
+RUN chmod +x /script/entrypoint.sh
 
-CMD ["mariadbd", "--user=mysql", "--datadir=/var/lib/mysql"]
+ENTRYPOINT ["/script/entrypoint.sh"]
